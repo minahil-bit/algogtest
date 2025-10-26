@@ -17,50 +17,53 @@ Built using:
 
 ### 1. Clone the Repository
 ```bash
-git clone git@github.com:minahil-bit/algogtest.git
-cd algogtest
-2️⃣ Install Dependencies
+git clone https://github.com/your-username/laravel-dashboard.git
+cd laravel-dashboard 
+```
+### 2. Install Dependencies
+```bash
 composer install
 npm install
 npm run dev
-3. Configure Environment
+```
+### 3. Configure Environment
 Copy .env.example to .env and update database details.
 
-bash
-Copy code
+```bash
+
 cp .env.example .env
+```
 Then generate your application key:
 
-bash
-Copy code
+```bash
+
 php artisan key:generate
-🗄️ Database Setup
-1. Run Migrations
-bash
-Copy code
+```
+## 🗄️ Database Setup
+### 1. Run Migrations
+```bash
 php artisan migrate
-2. Run Seeders
+```
+### 2. Run Seeders
 Seeders populate your database with sample data for testing.
 
-bash
-Copy code
+``` bash
+
 php artisan db:seed
 (If you want to rerun from scratch:)
+```
 
-bash
-Copy code
-php artisan migrate:fresh --seed
-🚀 Running the Application
-1. Start the Local Server
-bash
-Copy code
+## 🚀 Running the Application
+### 1. Start the Local Server
+```bash
 php artisan serve
 Your app will be available at:
 👉 http://localhost:8000
+```
 
-2. View the Dashboard
+## 2. View the Dashboard
 Open in your browser:
 
-bash
-Copy code
+```bash
 http://localhost:8000/dashboard
+```
